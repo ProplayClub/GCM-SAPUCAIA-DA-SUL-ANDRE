@@ -754,7 +754,14 @@ resetEssay();show('calendar');
 
 
 
-const firebaseConfig = null; // Inserir exclusivamente a configuração do novo projeto Firebase.
+const firebaseConfig = {
+  "apiKey": "AIzaSyAlG2hGSe2al-_bT773PCm4PCurzlMAxAo",
+  "authDomain": "gcm-sapucaia.firebaseapp.com",
+  "projectId": "gcm-sapucaia",
+  "storageBucket": "gcm-sapucaia.firebasestorage.app",
+  "messagingSenderId": "277036743507",
+  "appId": "1:277036743507:web:883deb2d7298ba8cefbfa6"
+};
 if(!firebaseConfig){document.getElementById('cloudStatus').textContent='LOCAL — FIREBASE A CONFIGURAR';document.getElementById('sharedStatus').textContent='SINCRONIZAÇÃO A CONFIGURAR';document.getElementById('resetRecordsBtn').addEventListener('click',()=>{if(confirm('ZERAR REGISTROS LOCAIS? Será gerado um backup JSON. Os textos e links serão preservados.')){if(window.GCMSapucaiaCloudBridge.resetRecords())document.getElementById('resetRecordsFeedback').textContent='REGISTROS LOCAIS ZERADOS';}});}else{
 const {initializeApp}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js');
 const {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged}=await import('https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js');

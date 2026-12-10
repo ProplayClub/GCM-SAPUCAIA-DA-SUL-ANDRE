@@ -172,9 +172,66 @@ body{background:#fff}
 .day.final{background:var(--red);color:#fff;border-color:#902029}.site-hero-image{width:100%;height:auto;object-fit:contain}.brand-emblem{width:35px;height:35px}.brand h1{border-bottom-color:var(--yellow)}
 
 .profile-tab{border-left:4px solid var(--profile-accent);padding-left:9px}.profile-tab[data-profile=andre]{--profile-accent:#e8bd36}.profile-tab[data-profile=jessica]{--profile-accent:#a987d1}.profile-tab[data-profile=taina]{--profile-accent:#c52d38}.profile-tab[data-profile=eloisa]{--profile-accent:#e88fbc}.profile-tab.active{background:var(--profile-accent);border-color:var(--profile-accent);color:#171a1c}.profile-tab[data-profile=taina].active{color:white}.profile-tab:disabled{opacity:.5}.access-note{padding:11px 15px;margin-bottom:12px;color:#34424d;font-size:12px;font-weight:700}.private-disabled .headnumbers,.private-disabled #subjectTotals{visibility:hidden}.private-disabled [data-view=history],.private-disabled [data-view=planning],.private-disabled [data-view=backup],.private-disabled [data-view=adjust]{display:none}.profile-tabs{display:contents}.profile-tab{white-space:nowrap}
+
+/* ===== Layout V5 — tema operacional escuro ===== */
+:root{--page-bg:#0d1117;--panel-dark:#101823;--panel-dark-2:#0b121a;--panel-border:rgba(214,176,79,.22);--light-text:#ecf2f7;--muted-text:#9fb0bf;--gold:#d9b55f;--gold-2:#f1d487;--green:#0f5ea8;--greenbg:#173452;--line:#dbe2ea;--darkline:#243345;--yellow:#d9b55f}
+body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(13,17,23,.1) 26%),linear-gradient(180deg,#10151c 0%,#0d1117 100%);color:#152231}
+.top-quote{background:#030507;color:#fff;text-align:center;text-transform:uppercase;font-size:clamp(12px,1.05vw,18px);font-weight:900;letter-spacing:1px;padding:10px 18px;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:3}
+.site-hero{box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.yellow-stripe{height:6px;background:linear-gradient(90deg,#0f6f2b 0%,#17b04a 50%,#0f6f2b 100%);box-shadow:0 0 22px rgba(23,176,74,.38)}
+.top{background:linear-gradient(180deg,#111923 0%,#0b1016 100%);color:#fff;border-bottom:1px solid rgba(255,255,255,.06);box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.topin{padding:18px 22px 14px}
+.brand .kicker{color:var(--gold);letter-spacing:1.9px}
+.brand h1{color:#fff;border-bottom-color:var(--gold);text-shadow:0 4px 14px rgba(0,0,0,.35)}
+.brand-subtitle{color:#aebbc8}
+.headnumber{background:rgba(255,255,255,.03);border:1px solid rgba(214,176,79,.18);border-radius:10px;backdrop-filter:blur(8px)}
+.headnumber span,.mini-subject{color:#d5dee6}.headnumber strong{color:#fff}
+.syncbar{background:linear-gradient(180deg,#111821 0%,#0c1117 100%);border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.cloud-label,.cloud-btn{color:var(--gold)!important;border-color:var(--gold)!important}.cloud-account,.cloud-status{color:#cfdae4!important}
+.layout{max-width:1720px;gap:20px;margin:22px auto 40px;padding:0 22px}
+.main .surface{border-radius:18px;border:1px solid rgba(219,226,234,.88);box-shadow:0 14px 34px rgba(0,0,0,.12)}
+.panelhead{background:linear-gradient(180deg,#172331 0%,#101923 100%);color:#fff;border-bottom:1px solid #243345}.panelhead small{color:#bfcbd6}
+.calendar-foot{background:#f5f8fb;border-top:1px solid #dde6ee}
+.left .sidenav{background:linear-gradient(180deg,var(--panel-dark) 0%,var(--panel-dark-2) 100%);border:1px solid var(--panel-border);border-radius:20px;padding:16px;box-shadow:0 18px 36px rgba(0,0,0,.26)}
+.nav-hero{background:linear-gradient(145deg,rgba(217,181,95,.18) 0%,rgba(217,181,95,.06) 100%);border:1px solid rgba(217,181,95,.22);border-radius:18px;padding:14px 14px 13px;color:#fff;margin-bottom:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
+.nav-hero-kicker{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d8bf7d;margin-bottom:6px;font-weight:800}
+.nav-hero strong{display:block;font-size:17px;letter-spacing:.3px;margin-bottom:4px}
+.nav-hero small{display:block;color:#aab9c7;line-height:1.4;font-size:12px}
+.nav-title{background:transparent;border:none;color:#d9b55f;padding:0;margin:16px 2px 8px;font-size:11px;letter-spacing:2.2px;font-weight:900}
+.nav-title.nav-home{background:linear-gradient(135deg,#1a2532 0%,#101924 100%);border:1px solid rgba(217,181,95,.28);border-radius:16px;color:#fff;padding:14px 16px;margin:0 0 12px;font-size:13px;letter-spacing:1.2px;text-align:center;box-shadow:0 10px 20px rgba(0,0,0,.22)}
+.nav-title.nav-home:hover{background:linear-gradient(135deg,#223142 0%,#121d28 100%);border-color:#d9b55f}
+.profile-tabs{display:grid;gap:8px}
+.menu-item{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 14px;background:rgba(255,255,255,.03);border:1px solid rgba(132,153,176,.18);border-radius:14px;color:var(--light-text);font-size:12px;font-weight:780;letter-spacing:.25px;transition:transform .16s ease,background .16s ease,border-color .16s ease,box-shadow .16s ease}
+.menu-item:hover{background:rgba(217,181,95,.1);border-color:rgba(217,181,95,.3);color:#fff;transform:translateY(-1px);box-shadow:0 10px 18px rgba(0,0,0,.16)}
+.menu-item.active{background:linear-gradient(135deg,#d9b55f 0%,#c39a40 100%);border-color:#e8cb86;color:#1b1d20;box-shadow:0 12px 22px rgba(0,0,0,.2)}
+.menu-item.active:hover{color:#1b1d20;background:linear-gradient(135deg,#e3c67a 0%,#cb9d3b 100%)}
+.profile-tab[data-profile="andre"]{border-left:4px solid #d9b55f}.profile-tab[data-profile="jessica"]{border-left:4px solid #9b7cff}.profile-tab[data-profile="taina"]{border-left:4px solid #e25050}.profile-tab[data-profile="eloisa"]{border-left:4px solid #ff74bf}
+.navrule{height:1px;background:linear-gradient(90deg,transparent,rgba(217,181,95,.34),transparent);margin:16px 0}
+.right .tactical-panel{background:linear-gradient(180deg,var(--panel-dark) 0%,var(--panel-dark-2) 100%);border:1px solid var(--panel-border);border-radius:20px;color:#eef3f8;box-shadow:0 18px 36px rgba(0,0,0,.26)}
+.right-title{background:linear-gradient(135deg,#1a2532 0%,#101924 100%);border-bottom:1px solid rgba(255,255,255,.08);padding:16px 16px 14px;color:#fff;font-size:13px;letter-spacing:1.2px}
+.right-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px 14px 4px}
+.summary-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:12px 10px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
+.summary-card span{display:block;font-size:10px;letter-spacing:1.6px;font-weight:800;color:#a5b6c5;text-transform:uppercase;margin-bottom:6px}
+.summary-card strong{display:block;font-size:24px;line-height:1.05;color:#fff}.summary-card small{display:block;color:#95a7b7;font-size:11px;margin-top:4px}
+.examgroup{padding:16px 15px 12px}.examgroup+.examgroup{border-top:1px solid rgba(255,255,255,.08)}
+.examrow{align-items:flex-start}.group-subtitle{margin:4px 0 0;color:#8ea2b2;font-size:11px}.examgroup h3{font-size:13px;color:#fff;letter-spacing:.6px}
+.pill{border:none;border-radius:999px;background:linear-gradient(135deg,#f0d58e 0%,#d2aa4d 100%);color:#171a1d;min-width:72px;padding:6px 10px;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:0 10px 20px rgba(0,0,0,.18)}
+.pill strong{color:#171a1d;font-size:18px}
+.examcount{font-size:11px;color:#98aab9;margin:7px 0 12px;letter-spacing:.3px}.subjectlist{display:grid;gap:8px}.subjectlist li{border:none;padding:0}
+.subject-link{width:100%;text-align:left;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;color:#eef3f8;transition:transform .16s ease,background .16s ease,border-color .16s ease,box-shadow .16s ease}
+.subject-link:hover{background:rgba(217,181,95,.1);border-color:rgba(217,181,95,.32);transform:translateY(-1px);box-shadow:0 12px 22px rgba(0,0,0,.16)}
+.subject-link-label{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;font-weight:780;font-size:12px}
+.subject-link small{display:inline-block;color:#98aab9;font-size:11px;font-weight:650}
+.rightfoot{padding:15px 16px 18px;border-top:1px solid rgba(255,255,255,.08);background:rgba(0,0,0,.16)}
+.rightfoot strong{display:block;color:#fff;font-size:12px;letter-spacing:1px;margin-bottom:10px}.quick-list{display:grid;gap:7px}.quick-list span{display:block;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:10px 12px;color:#a9b9c6;font-size:11px}
+@media(max-width:1180px){.layout{grid-template-columns:170px minmax(300px,1fr) 250px}}
+@media(max-width:790px){.top-quote{font-size:11px;padding:9px 12px}.left .sidenav,.right .tactical-panel{border-radius:18px}.nav-hero{margin-bottom:10px}.nav-title.nav-home{text-align:left}.right-summary{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:12px}.summary-card strong{font-size:20px}.sidenav{display:flex;gap:6px 8px;align-items:center;flex-wrap:wrap;padding:12px}.nav-hero{flex:1 0 100%}.profile-tabs{display:flex;flex-wrap:wrap;gap:8px}.profile-tabs .menu-item{width:auto}.menu-item{padding:10px 12px}.nav-title{flex:1 0 100%;margin-top:8px}.navrule{flex:1 0 100%}}
+@media(max-width:560px){.right-summary{grid-template-columns:1fr}.subject-link-label{flex-direction:column;align-items:flex-start}.summary-card strong{font-size:22px}}
+
 </style>
 </head>
 <body>
+<div class="top-quote">O QUE FIZEMOS NA VIDA ECOA NA ETERNIDADE!</div>
 
 <div class="site-hero" aria-label="Banner motivacional do projeto">
   <div class="site-hero-inner">
@@ -207,6 +264,11 @@ body{background:#fff}
 <div class="layout">
  <aside class="left">
   <nav class="surface sidenav" aria-label="Menu">
+   <div class="nav-hero">
+    <span class="nav-hero-kicker">CENTRAL DE COMANDO</span>
+    <strong>PROJETO SAPUCAIA</strong>
+    <small>Painel tático de estudo, registros e planejamento.</small>
+   </div>
    <button class="nav-title nav-home" type="button" data-view="calendar" aria-label="Abrir calendário do cronograma">CRONOGRAMA</button>
    <div class="profile-tabs" aria-label="Calendários de fevereiro">
    <button class="menu-item profile-tab" data-profile="andre" type="button">ANDRÉ</button>
@@ -347,10 +409,34 @@ body{background:#fff}
    </div>
   </section>
  </main>
- <aside class="right"><div class="surface"><div class="right-title">MATÉRIAS E PESOS</div>
-   <div class="examgroup"><div class="examrow"><h3>CONHECIMENTOS GERAIS</h3><span class="pill">PESO<strong>1</strong></span></div><div class="examcount">30 QUESTÕES • 30 PONTOS</div><ul class="subjectlist"><li><button class="subject-link" type="button" data-edital="pt"><span class="subject-link-label">LÍNGUA PORTUGUESA <small>(15 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="mrl"><span class="subject-link-label">RACIOCÍNIO LÓGICO/MATEMÁTICA <small>(5 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="leg"><span class="subject-link-label">NOÇÕES DE LEGISLAÇÃO <small>(5 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="inf"><span class="subject-link-label">INFORMÁTICA <small>(5 questões)</small></span></button></li></ul></div>
-   <div class="examgroup"><div class="examrow"><h3>CONHECIMENTOS ESPECÍFICOS</h3><span class="pill">PESO<strong>2</strong></span></div><div class="examcount">20 QUESTÕES • 40 PONTOS</div><ul class="subjectlist"><li><button class="subject-link" type="button" data-edital="esp"><span class="subject-link-label">CONHECIMENTOS ESPECÍFICOS <small>(20 questões)</small></span></button></li></ul></div>
-   <div class="rightfoot"><strong>PROVA OBJETIVA</strong>50 QUESTÕES • 70 PONTOS</div>
+ <aside class="right"><div class="surface tactical-panel">
+   <div class="right-title">PAINEL TÁTICO DA PROVA</div>
+   <div class="right-summary">
+    <div class="summary-card"><span>TOTAL</span><strong>50</strong><small>questões</small></div>
+    <div class="summary-card"><span>PONTOS</span><strong>70</strong><small>máximo</small></div>
+    <div class="summary-card"><span>PROVA</span><strong>28/02</strong><small>domingo</small></div>
+   </div>
+   <div class="examgroup">
+    <div class="examrow"><div><h3>CONHECIMENTOS GERAIS</h3><p class="group-subtitle">Base da prova objetiva</p></div><span class="pill">PESO<strong>1</strong></span></div><div class="examcount">30 QUESTÕES • 30 PONTOS</div>
+    <ul class="subjectlist">
+     <li><button class="subject-link" type="button" data-edital="pt"><span class="subject-link-label">LÍNGUA PORTUGUESA <small>15 questões</small></span></button></li>
+     <li><button class="subject-link" type="button" data-edital="mrl"><span class="subject-link-label">RACIOCÍNIO LÓGICO / MATEMÁTICA <small>5 questões</small></span></button></li>
+     <li><button class="subject-link" type="button" data-edital="leg"><span class="subject-link-label">NOÇÕES DE LEGISLAÇÃO <small>5 questões</small></span></button></li>
+     <li><button class="subject-link" type="button" data-edital="inf"><span class="subject-link-label">INFORMÁTICA <small>5 questões</small></span></button></li>
+    </ul></div>
+   <div class="examgroup examgroup-special">
+    <div class="examrow"><div><h3>CONHECIMENTOS ESPECÍFICOS</h3><p class="group-subtitle">Maior impacto na nota final</p></div><span class="pill">PESO<strong>2</strong></span></div><div class="examcount">20 QUESTÕES • 40 PONTOS</div>
+    <ul class="subjectlist">
+     <li><button class="subject-link" type="button" data-edital="esp"><span class="subject-link-label">CONHECIMENTOS ESPECÍFICOS <small>20 questões</small></span></button></li>
+    </ul></div>
+   <div class="rightfoot">
+    <strong>LEITURA RÁPIDA</strong>
+    <div class="quick-list">
+     <span>Gerais: 42,9% da pontuação</span>
+     <span>Específicos: 57,1% da pontuação</span>
+     <span>Clique em cada matéria para abrir o conteúdo do edital</span>
+    </div>
+   </div>
  </div></aside>
 </div>
 <script>

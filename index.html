@@ -173,64 +173,41 @@ body{background:#fff}
 
 .profile-tab{border-left:4px solid var(--profile-accent);padding-left:9px}.profile-tab[data-profile=andre]{--profile-accent:#e8bd36}.profile-tab[data-profile=jessica]{--profile-accent:#a987d1}.profile-tab[data-profile=taina]{--profile-accent:#c52d38}.profile-tab[data-profile=eloisa]{--profile-accent:#e88fbc}.profile-tab.active{background:var(--profile-accent);border-color:var(--profile-accent);color:#171a1c}.profile-tab[data-profile=taina].active{color:white}.profile-tab:disabled{opacity:.5}.access-note{padding:11px 15px;margin-bottom:12px;color:#34424d;font-size:12px;font-weight:700}.private-disabled .headnumbers,.private-disabled #subjectTotals{visibility:hidden}.private-disabled [data-view=history],.private-disabled [data-view=planning],.private-disabled [data-view=backup],.private-disabled [data-view=adjust]{display:none}.profile-tabs{display:contents}.profile-tab{white-space:nowrap}
 
-/* ===== Layout V5 — tema operacional escuro ===== */
-:root{--page-bg:#0d1117;--panel-dark:#101823;--panel-dark-2:#0b121a;--panel-border:rgba(214,176,79,.22);--light-text:#ecf2f7;--muted-text:#9fb0bf;--gold:#d9b55f;--gold-2:#f1d487;--green:#0f5ea8;--greenbg:#173452;--line:#dbe2ea;--darkline:#243345;--yellow:#d9b55f}
-body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(13,17,23,.1) 26%),linear-gradient(180deg,#10151c 0%,#0d1117 100%);color:#152231}
-.top-quote{background:#030507;color:#fff;text-align:center;text-transform:uppercase;font-size:clamp(12px,1.05vw,18px);font-weight:900;letter-spacing:1px;padding:10px 18px;border-bottom:1px solid rgba(255,255,255,.08);position:relative;z-index:3}
-.site-hero{box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.yellow-stripe{height:6px;background:linear-gradient(90deg,#0f6f2b 0%,#17b04a 50%,#0f6f2b 100%);box-shadow:0 0 22px rgba(23,176,74,.38)}
-.top{background:linear-gradient(180deg,#111923 0%,#0b1016 100%);color:#fff;border-bottom:1px solid rgba(255,255,255,.06);box-shadow:0 12px 28px rgba(0,0,0,.25)}
-.topin{padding:18px 22px 14px}
-.brand .kicker{color:var(--gold);letter-spacing:1.9px}
-.brand h1{color:#fff;border-bottom-color:var(--gold);text-shadow:0 4px 14px rgba(0,0,0,.35)}
-.brand-subtitle{color:#aebbc8}
-.headnumber{background:rgba(255,255,255,.03);border:1px solid rgba(214,176,79,.18);border-radius:10px;backdrop-filter:blur(8px)}
-.headnumber span,.mini-subject{color:#d5dee6}.headnumber strong{color:#fff}
-.syncbar{background:linear-gradient(180deg,#111821 0%,#0c1117 100%);border-top:1px solid rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.04);box-shadow:0 8px 20px rgba(0,0,0,.15)}
-.cloud-label,.cloud-btn{color:var(--gold)!important;border-color:var(--gold)!important}.cloud-account,.cloud-status{color:#cfdae4!important}
-.layout{max-width:1720px;gap:20px;margin:22px auto 40px;padding:0 22px}
-.main .surface{border-radius:18px;border:1px solid rgba(219,226,234,.88);box-shadow:0 14px 34px rgba(0,0,0,.12)}
-.panelhead{background:linear-gradient(180deg,#172331 0%,#101923 100%);color:#fff;border-bottom:1px solid #243345}.panelhead small{color:#bfcbd6}
-.calendar-foot{background:#f5f8fb;border-top:1px solid #dde6ee}
-.left .sidenav{background:linear-gradient(180deg,var(--panel-dark) 0%,var(--panel-dark-2) 100%);border:1px solid var(--panel-border);border-radius:20px;padding:16px;box-shadow:0 18px 36px rgba(0,0,0,.26)}
-.nav-hero{background:linear-gradient(145deg,rgba(217,181,95,.18) 0%,rgba(217,181,95,.06) 100%);border:1px solid rgba(217,181,95,.22);border-radius:18px;padding:14px 14px 13px;color:#fff;margin-bottom:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
-.nav-hero-kicker{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#d8bf7d;margin-bottom:6px;font-weight:800}
-.nav-hero strong{display:block;font-size:17px;letter-spacing:.3px;margin-bottom:4px}
-.nav-hero small{display:block;color:#aab9c7;line-height:1.4;font-size:12px}
-.nav-title{background:transparent;border:none;color:#d9b55f;padding:0;margin:16px 2px 8px;font-size:11px;letter-spacing:2.2px;font-weight:900}
-.nav-title.nav-home{background:linear-gradient(135deg,#1a2532 0%,#101924 100%);border:1px solid rgba(217,181,95,.28);border-radius:16px;color:#fff;padding:14px 16px;margin:0 0 12px;font-size:13px;letter-spacing:1.2px;text-align:center;box-shadow:0 10px 20px rgba(0,0,0,.22)}
-.nav-title.nav-home:hover{background:linear-gradient(135deg,#223142 0%,#121d28 100%);border-color:#d9b55f}
-.profile-tabs{display:grid;gap:8px}
-.menu-item{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 14px;background:rgba(255,255,255,.03);border:1px solid rgba(132,153,176,.18);border-radius:14px;color:var(--light-text);font-size:12px;font-weight:780;letter-spacing:.25px;transition:transform .16s ease,background .16s ease,border-color .16s ease,box-shadow .16s ease}
-.menu-item:hover{background:rgba(217,181,95,.1);border-color:rgba(217,181,95,.3);color:#fff;transform:translateY(-1px);box-shadow:0 10px 18px rgba(0,0,0,.16)}
-.menu-item.active{background:linear-gradient(135deg,#d9b55f 0%,#c39a40 100%);border-color:#e8cb86;color:#1b1d20;box-shadow:0 12px 22px rgba(0,0,0,.2)}
-.menu-item.active:hover{color:#1b1d20;background:linear-gradient(135deg,#e3c67a 0%,#cb9d3b 100%)}
-.profile-tab[data-profile="andre"]{border-left:4px solid #d9b55f}.profile-tab[data-profile="jessica"]{border-left:4px solid #9b7cff}.profile-tab[data-profile="taina"]{border-left:4px solid #e25050}.profile-tab[data-profile="eloisa"]{border-left:4px solid #ff74bf}
-.navrule{height:1px;background:linear-gradient(90deg,transparent,rgba(217,181,95,.34),transparent);margin:16px 0}
-.right .tactical-panel{background:linear-gradient(180deg,var(--panel-dark) 0%,var(--panel-dark-2) 100%);border:1px solid var(--panel-border);border-radius:20px;color:#eef3f8;box-shadow:0 18px 36px rgba(0,0,0,.26)}
-.right-title{background:linear-gradient(135deg,#1a2532 0%,#101924 100%);border-bottom:1px solid rgba(255,255,255,.08);padding:16px 16px 14px;color:#fff;font-size:13px;letter-spacing:1.2px}
-.right-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px 14px 4px}
-.summary-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:12px 10px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.03)}
-.summary-card span{display:block;font-size:10px;letter-spacing:1.6px;font-weight:800;color:#a5b6c5;text-transform:uppercase;margin-bottom:6px}
-.summary-card strong{display:block;font-size:24px;line-height:1.05;color:#fff}.summary-card small{display:block;color:#95a7b7;font-size:11px;margin-top:4px}
-.examgroup{padding:16px 15px 12px}.examgroup+.examgroup{border-top:1px solid rgba(255,255,255,.08)}
-.examrow{align-items:flex-start}.group-subtitle{margin:4px 0 0;color:#8ea2b2;font-size:11px}.examgroup h3{font-size:13px;color:#fff;letter-spacing:.6px}
-.pill{border:none;border-radius:999px;background:linear-gradient(135deg,#f0d58e 0%,#d2aa4d 100%);color:#171a1d;min-width:72px;padding:6px 10px;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:0 10px 20px rgba(0,0,0,.18)}
-.pill strong{color:#171a1d;font-size:18px}
-.examcount{font-size:11px;color:#98aab9;margin:7px 0 12px;letter-spacing:.3px}.subjectlist{display:grid;gap:8px}.subjectlist li{border:none;padding:0}
-.subject-link{width:100%;text-align:left;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;color:#eef3f8;transition:transform .16s ease,background .16s ease,border-color .16s ease,box-shadow .16s ease}
-.subject-link:hover{background:rgba(217,181,95,.1);border-color:rgba(217,181,95,.32);transform:translateY(-1px);box-shadow:0 12px 22px rgba(0,0,0,.16)}
-.subject-link-label{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;font-weight:780;font-size:12px}
-.subject-link small{display:inline-block;color:#98aab9;font-size:11px;font-weight:650}
-.rightfoot{padding:15px 16px 18px;border-top:1px solid rgba(255,255,255,.08);background:rgba(0,0,0,.16)}
-.rightfoot strong{display:block;color:#fff;font-size:12px;letter-spacing:1px;margin-bottom:10px}.quick-list{display:grid;gap:7px}.quick-list span{display:block;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:10px 12px;color:#a9b9c6;font-size:11px}
-@media(max-width:1180px){.layout{grid-template-columns:170px minmax(300px,1fr) 250px}}
-@media(max-width:790px){.top-quote{font-size:11px;padding:9px 12px}.left .sidenav,.right .tactical-panel{border-radius:18px}.nav-hero{margin-bottom:10px}.nav-title.nav-home{text-align:left}.right-summary{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:12px}.summary-card strong{font-size:20px}.sidenav{display:flex;gap:6px 8px;align-items:center;flex-wrap:wrap;padding:12px}.nav-hero{flex:1 0 100%}.profile-tabs{display:flex;flex-wrap:wrap;gap:8px}.profile-tabs .menu-item{width:auto}.menu-item{padding:10px 12px}.nav-title{flex:1 0 100%;margin-top:8px}.navrule{flex:1 0 100%}}
-@media(max-width:560px){.right-summary{grid-template-columns:1fr}.subject-link-label{flex-direction:column;align-items:flex-start}.summary-card strong{font-size:22px}}
+/* V6 — layout carvão, cartões compactos, sem elementos decorativos excedentes. */
+:root{background:#141416;--yellow:#e8bd36;--green:#303034;--greenbg:#efeff1;--line:#dedee1;--darkline:#dedee1;--accent:#e8bd36;--accent-ink:#242017;--accent-soft:#fbf4df;--accent-line:#d9c279}
+body{background:#141416;color:#252528;min-height:100vh}
+body[data-active-profile=jessica]{--accent:#b99ce5;--accent-soft:#f3edf9;--accent-line:#cab6e7;--accent-ink:#322044}
+body[data-active-profile=fabiano]{--accent:#60b7d5;--accent-soft:#e7f4f9;--accent-line:#9ccfe0;--accent-ink:#163e4e}
+body[data-active-profile=taina]{--accent:#d84f58;--accent-soft:#fcebed;--accent-line:#e7a0a6;--accent-ink:#fff}
+body[data-active-profile=eloisa]{--accent:#e88fbc;--accent-soft:#fceef5;--accent-line:#e9b4d0;--accent-ink:#482436}
+.top-quote{background:#000;color:#f2f2f2;text-align:center;font-size:11px;font-weight:700;letter-spacing:.65px;padding:8px 12px;line-height:1.3}
+.site-hero{background:#000}.site-hero-inner{max-width:none}.site-hero-image{width:100%;height:auto;object-fit:contain}
+.top{background:#171719;box-shadow:none;border-bottom:1px solid #303033}.topin{padding:7px 20px;gap:7px 15px}
+.brand .kicker{color:var(--accent);font-size:9px}.brand h1{border:0;padding-bottom:0;font-size:17px}.headnumber{background:#202023;border:1px solid #36363a;border-radius:6px}.headnumber strong{color:#fafafa}.headnumber span{color:#bcbcc2}
+.syncbar{background:#1c1c1f;border-bottom:1px solid #303033;border-top:0;box-shadow:none}.syncbar .cloud-label,.syncbar .cloud-btn{color:var(--accent);border-color:var(--accent)}
+.layout{max-width:1640px;margin:19px auto 32px;padding:0 20px;grid-template-columns:200px minmax(0,1fr) 270px;gap:18px}.left,.right{top:12px}
+.main .surface{border:1px solid #dcdcdf;background:#fff;border-radius:12px;box-shadow:0 3px 16px #0002}
+.panelhead{background:#fff;color:#242427;padding:15px 20px;border-bottom:1px solid #e5e5e8}.panelhead h2{font-size:13px;letter-spacing:1.3px}.month{padding:20px}.month h3{font-size:23px;letter-spacing:.4px;margin:0 0 18px}.calgrid{gap:8px}.weekday{font-size:11px;letter-spacing:.6px;color:#737379}.day{border-radius:8px;min-height:76px;border:1px solid #dddde0;background:#f6f6f7;color:#29292d;box-shadow:none}.day.study{background:var(--accent-soft);border-color:var(--accent-line);color:#333}.day.study.blank-day{background:#f7f7f8;border:1px solid #e3e3e6;color:#55555b}.day.study.blank-day:hover:not(:disabled),.day.study:hover:not(:disabled){background:var(--accent-soft);border-color:var(--accent);color:#29292d}.day.study.done,.day.study.partial{border:2px solid var(--accent);background:var(--accent-soft);color:#29292d}.day.study.selected{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);box-shadow:none}.day.general,.day.final{background:#b92d36;border-color:#a32830;color:white}.day.exam{background:#232326;border-color:#232326;color:white}.day.study.pending,.day.study.pending:hover:not(:disabled){background:#ffdd9c;border-color:#d17710;color:#633900}.calendar-foot{border-top:1px solid #e1e1e4;background:#f7f7f8;color:#56565a;padding:12px 18px}
+/* Left navigation: three small sections, no giant header. */
+.left .sidenav{background:#1d1d20;border:1px solid #333337;border-radius:12px;padding:12px;box-shadow:none}
+.nav-title,.nav-title.nav-home{background:transparent;border:none;color:#a2a2a8;padding:8px 8px 7px;margin:0 0 4px;font-size:10px;font-weight:800;letter-spacing:1.5px;text-align:left;box-shadow:none}.nav-title.nav-home:hover{color:#fff;background:#29292c;border-radius:5px;border:0}
+.profile-tabs,.month-tabs{display:grid;gap:5px}.month-tabs{border-top:1px solid #363639;padding-top:9px;margin-top:10px}
+.left .menu-item{display:flex;align-items:center;gap:9px;text-align:left;padding:10px 10px;border:1px solid transparent;border-radius:6px;background:transparent;color:#ededf0;font-weight:700;font-size:11px;margin:0;line-height:1.3;letter-spacing:.2px;min-height:36px}.left .menu-item:hover{background:#2b2b30;color:#fff;border-color:#404045}.left .menu-item.active{background:#36363a;color:#fff;border:1px solid #48484d}.left .menu-item:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.profile-tab[data-profile=andre]{--profile-accent:#e8bd36}.profile-tab[data-profile=jessica]{--profile-accent:#b99ce5}.profile-tab[data-profile=fabiano]{--profile-accent:#60b7d5}.profile-tab[data-profile=taina]{--profile-accent:#d84f58}.profile-tab[data-profile=eloisa]{--profile-accent:#e88fbc}
+.left .profile-tab::before{content:'';width:8px;height:8px;flex:none;border-radius:50%;background:var(--profile-accent)}.left .profile-tab.active{border-left:3px solid var(--profile-accent);background:#303034;padding-left:8px}.left .profile-tab.active::after{content:'›';margin-left:auto;color:var(--profile-accent);font-size:17px;line-height:1}
+.left .month-tab{color:#bebec4;font-size:11px}.left .month-tab small{margin-left:auto;font-weight:500;color:#a2a2a8;font-size:10px}.left .month-tab.active{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}.left .month-tab.active small{color:inherit;opacity:.8}
+.navrule{height:1px;background:#363639;margin:10px 0 6px}.left [data-view=history]::before{content:'≡';font-size:16px;line-height:1}.left [data-view=planning]::before{content:'▥';font-size:15px;line-height:1}.left [data-view=backup]::before{content:'↓';font-size:17px;line-height:1}.left [data-view=adjust]::before{content:'⚙';font-size:15px;line-height:1}
+/* Right navigation: independent cards, high contrast, no hover underline. */
+.right .exam-panel{background:#1d1d20;border:1px solid #333337;border-radius:12px;color:#f4f4f5;overflow:hidden;box-shadow:none}.right-title{background:transparent;border:0;border-bottom:1px solid #353539;padding:15px 14px;font-size:11px;letter-spacing:1.1px;color:#f0f0f2}
+.examgroup{padding:13px 12px 14px}.examgroup+.examgroup{border-top:1px solid #353539}.examgroup h3{font-size:11px;color:#f1f1f3;line-height:1.4}.examcount{color:#a5a5ad;font-size:10px;margin:5px 0 10px}.pill{background:#313136;border:1px solid #444449;border-radius:6px;color:#bcbcc2;min-width:43px;padding:4px 7px;font-size:8px}.pill strong{color:var(--accent);font-size:16px}.subjectlist{display:grid;gap:6px}.subjectlist li{border:0;padding:0}.right .subject-link{width:100%;display:flex;align-items:center;gap:8px;border:1px solid #e1e1e4;background:#f9f9fa;color:#28282d;padding:10px 9px;border-radius:7px;font-size:10.5px;font-weight:750;line-height:1.35;text-decoration:none!important}.right .subject-link::before{content:'';width:3px;height:27px;border-radius:3px;flex:none;background:var(--accent)}.right .subject-link:hover,.right .subject-link.active{background:var(--accent-soft);border-color:var(--accent);color:#28282d;text-decoration:none!important}.subject-link-label{display:block;flex:1;min-width:0}.subject-link-label small{display:block;color:#73737a;font-size:10px;font-weight:500;margin-top:3px}.right .subject-link:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.rightfoot{border-top:1px solid #353539;background:#202023;padding:13px 12px 14px}.exam-total-title{display:block;font-size:10px;font-weight:800;letter-spacing:1px;color:#c4c4c9;margin-bottom:10px}.exam-totals{display:grid;grid-template-columns:1fr 1fr;gap:8px}.exam-totals>div{background:#2c2c30;border:1px solid #404045;border-radius:7px;padding:9px 8px;text-align:center}.exam-totals strong{font-size:24px;color:#fff;line-height:1.15;display:block}.exam-totals small{display:block;color:#b2b2b8;font-size:9px;font-weight:700;margin-top:3px}
+@media(max-width:1150px){.layout{grid-template-columns:165px minmax(0,1fr) 222px;gap:12px;padding:0 12px}.left .sidenav{padding:9px}.day{min-height:66px}.month{padding:14px}.calgrid{gap:5px}}
+@media(max-width:790px){.layout{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:12px}.left,.right{position:static}.left .sidenav{display:grid;grid-template-columns:1fr;gap:7px}.nav-title,.nav-title.nav-home{width:100%;padding:6px 8px;margin:0}.profile-tabs,.month-tabs{display:flex;flex-wrap:wrap;gap:5px;margin-top:0;padding-top:6px}.left .menu-item{width:auto;flex:1 0 auto;padding:8px}.left .month-tab{min-width:95px}.navrule{display:block;margin:3px 0}.right .subjectlist{grid-template-columns:1fr 1fr}.month h3{font-size:20px}.day{min-height:57px}.top-quote{font-size:10px}.headnumbers{gap:4px}.topin{padding:7px 10px}}
+@media(max-width:420px){.layout{padding:0 8px}.month{padding:12px 8px}.calgrid{gap:4px}.day{min-height:51px}.day small{font-size:8px}.right .subjectlist{grid-template-columns:1fr}.left .month-tab{min-width:85px;font-size:10px}}
 
 </style>
 </head>
-<body>
+<body data-active-profile="andre">
 <div class="top-quote">O QUE FIZEMOS NA VIDA ECOA NA ETERNIDADE!</div>
 
 <div class="site-hero" aria-label="Banner motivacional do projeto">
@@ -260,24 +237,23 @@ body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(
     <div class="cloud-controls"><button type="button" class="cloud-btn" id="sharedRetry" hidden>SINCRONIZAR TEXTOS</button></div>
   </div>
 </div>
-<div class="yellow-stripe"></div>
+
 <div class="layout">
  <aside class="left">
   <nav class="surface sidenav" aria-label="Menu">
-   <div class="nav-hero">
-    <span class="nav-hero-kicker">CENTRAL DE COMANDO</span>
-    <strong>PROJETO SAPUCAIA</strong>
-    <small>Painel tático de estudo, registros e planejamento.</small>
-   </div>
    <button class="nav-title nav-home" type="button" data-view="calendar" aria-label="Abrir calendário do cronograma">CRONOGRAMA</button>
-   <div class="profile-tabs" aria-label="Calendários de fevereiro">
+   <div class="profile-tabs" aria-label="Perfis de estudo">
    <button class="menu-item profile-tab" data-profile="andre" type="button">ANDRÉ</button>
    <button class="menu-item profile-tab" data-profile="jessica" type="button">JÉSSICA</button>
+   <button class="menu-item profile-tab" data-profile="fabiano" type="button">FABIANO</button>
    <button class="menu-item profile-tab" data-profile="taina" type="button">TAINÁ</button>
    <button class="menu-item profile-tab" data-profile="eloisa" type="button">ELOÍSA</button>
    </div>
-
-
+   <div class="month-tabs" aria-label="Meses do cronograma">
+    <button type="button" class="menu-item month-tab" data-month="2026-12"><span>DEZEMBRO</span><small>2026</small></button>
+    <button type="button" class="menu-item month-tab" data-month="2027-01"><span>JANEIRO</span><small>2027</small></button>
+    <button type="button" class="menu-item month-tab" data-month="2027-02"><span>FEVEREIRO</span><small>2027</small></button>
+   </div>
    <div class="navrule"></div>
    <div class="nav-title">HISTÓRICO</div>
    <button class="menu-item" type="button" data-view="history">REGISTROS</button>
@@ -288,7 +264,7 @@ body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(
    <button class="menu-item" type="button" data-view="adjust">AJUSTES</button>
   </nav>
  </aside>
- <main class="main"><div id="accessNote" class="surface access-note" role="status">Entre com sua conta Google para acessar o planejamento e os registros.</div>
+ <main class="main">
 
   <section class="surface edital-panel hidden" id="editalView" aria-label="Conteúdo programático do edital GCM SAPUCAIA">
    <div class="edital-top">
@@ -409,34 +385,10 @@ body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(
    </div>
   </section>
  </main>
- <aside class="right"><div class="surface tactical-panel">
-   <div class="right-title">PAINEL TÁTICO DA PROVA</div>
-   <div class="right-summary">
-    <div class="summary-card"><span>TOTAL</span><strong>50</strong><small>questões</small></div>
-    <div class="summary-card"><span>PONTOS</span><strong>70</strong><small>máximo</small></div>
-    <div class="summary-card"><span>PROVA</span><strong>28/02</strong><small>domingo</small></div>
-   </div>
-   <div class="examgroup">
-    <div class="examrow"><div><h3>CONHECIMENTOS GERAIS</h3><p class="group-subtitle">Base da prova objetiva</p></div><span class="pill">PESO<strong>1</strong></span></div><div class="examcount">30 QUESTÕES • 30 PONTOS</div>
-    <ul class="subjectlist">
-     <li><button class="subject-link" type="button" data-edital="pt"><span class="subject-link-label">LÍNGUA PORTUGUESA <small>15 questões</small></span></button></li>
-     <li><button class="subject-link" type="button" data-edital="mrl"><span class="subject-link-label">RACIOCÍNIO LÓGICO / MATEMÁTICA <small>5 questões</small></span></button></li>
-     <li><button class="subject-link" type="button" data-edital="leg"><span class="subject-link-label">NOÇÕES DE LEGISLAÇÃO <small>5 questões</small></span></button></li>
-     <li><button class="subject-link" type="button" data-edital="inf"><span class="subject-link-label">INFORMÁTICA <small>5 questões</small></span></button></li>
-    </ul></div>
-   <div class="examgroup examgroup-special">
-    <div class="examrow"><div><h3>CONHECIMENTOS ESPECÍFICOS</h3><p class="group-subtitle">Maior impacto na nota final</p></div><span class="pill">PESO<strong>2</strong></span></div><div class="examcount">20 QUESTÕES • 40 PONTOS</div>
-    <ul class="subjectlist">
-     <li><button class="subject-link" type="button" data-edital="esp"><span class="subject-link-label">CONHECIMENTOS ESPECÍFICOS <small>20 questões</small></span></button></li>
-    </ul></div>
-   <div class="rightfoot">
-    <strong>LEITURA RÁPIDA</strong>
-    <div class="quick-list">
-     <span>Gerais: 42,9% da pontuação</span>
-     <span>Específicos: 57,1% da pontuação</span>
-     <span>Clique em cada matéria para abrir o conteúdo do edital</span>
-    </div>
-   </div>
+ <aside class="right"><div class="surface exam-panel"><div class="right-title">MATÉRIAS E PESOS</div>
+   <div class="examgroup"><div class="examrow"><h3>CONHECIMENTOS GERAIS</h3><span class="pill">PESO<strong>1</strong></span></div><div class="examcount">30 QUESTÕES • 30 PONTOS</div><ul class="subjectlist"><li><button class="subject-link" type="button" data-edital="pt"><span class="subject-link-label">LÍNGUA PORTUGUESA <small>(15 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="mrl"><span class="subject-link-label">RACIOCÍNIO LÓGICO/MATEMÁTICA <small>(5 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="leg"><span class="subject-link-label">NOÇÕES DE LEGISLAÇÃO <small>(5 questões)</small></span></button></li><li><button class="subject-link" type="button" data-edital="inf"><span class="subject-link-label">INFORMÁTICA <small>(5 questões)</small></span></button></li></ul></div>
+   <div class="examgroup"><div class="examrow"><h3>CONHECIMENTOS ESPECÍFICOS</h3><span class="pill">PESO<strong>2</strong></span></div><div class="examcount">20 QUESTÕES • 40 PONTOS</div><ul class="subjectlist"><li><button class="subject-link" type="button" data-edital="esp"><span class="subject-link-label">CONHECIMENTOS ESPECÍFICOS <small>(20 questões)</small></span></button></li></ul></div>
+   <div class="rightfoot"><span class="exam-total-title">PROVA OBJETIVA</span><div class="exam-totals"><div><strong>50</strong><small>QUESTÕES</small></div><div><strong>70</strong><small>PONTOS</small></div></div></div>
  </div></aside>
 </div>
 <script>
@@ -451,7 +403,8 @@ body{background:radial-gradient(circle at top center,rgba(39,54,71,.48) 0%,rgba(
 
 
 const $=id=>document.getElementById(id);const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const dayType=date=>date==='2027-02-28'?'exam':STUDY.has(date)?'study':GENERAL.has(date)?'general':FINAL.has(date)?'final':'unplanned';
+ const EXTRA_DAYS=new Set();
+ const dayType=date=>date==='2027-02-28'?'exam':STUDY.has(date)||EXTRA_DAYS.has(date)?'study':GENERAL.has(date)?'general':FINAL.has(date)?'final':'unplanned';
  const STUDY=new Set(),GENERAL=new Set(['2027-02-07','2027-02-14','2027-02-21']),FINAL=new Set(['2027-02-24','2027-02-25','2027-02-26','2027-02-27']);
 // Duração antiga usada somente para manter as horas dos registros já concluídos.
  const legacyStudyMinutes=date=>0;
@@ -467,9 +420,10 @@ function parseStudyTime(value){const v=String(value).trim().toLowerCase().replac
  return validStudyMinutes(n)?n:null;
 }
 // Datas antigas preservadas para não perder horas registradas antes da mudança do calendário.
- const recordedStudyDate=date=>STUDY.has(date);
+ const recordedStudyDate=date=>STUDY.has(date)||EXTRA_DAYS.has(date);
 const hasSimContent=date=>['general','final'].includes(dayType(date));
 function fillDays(a,b,set){for(let d=new Date(a+'T12:00:00Z'),end=new Date(b+'T12:00:00Z');d<=end;d.setUTCDate(d.getUTCDate()+1))set.add(d.toISOString().slice(0,10))}
+ fillDays('2026-12-01','2027-01-31',EXTRA_DAYS);
  for(let n=1;n<=23;n++){const d='2027-02-'+String(n).padStart(2,'0');if(!GENERAL.has(d))STUDY.add(d);}
 const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&!Number.isNaN(Date.parse(d+'T12:00:00Z'));
 const datePt=d=>d.slice(8,10)+'/'+d.slice(5,7)+'/'+d.slice(0,4);
@@ -491,11 +445,11 @@ function migrateRecords(arr,days){for(const [i,r] of arr.entries()){if(!r||!vali
 function hydrate(raw){const x=fresh();const plans=Object.fromEntries(subjects.filter(s=>typeof raw?.subjectPlans?.[s.id]==='string').map(s=>[s.id,raw.subjectPlans[s.id]]));for(const [date,day] of Object.entries(raw?.days||{})){if(!validDate(date)||!day||typeof day!=='object')continue;x.days[date]={topic:String(day.topic||''),studied:!!day.studied,quizzes:Array.isArray(day.quizzes)?day.quizzes.map(normalizeQuiz):[],...(typeof day.generalTopic==='string'?{generalTopic:day.generalTopic}:{}),...(validStudyMinutes(day.studyMinutes)?{studyMinutes:day.studyMinutes}:{}),...(typeof day.pendingNotes==='string'?{pendingNotes:day.pendingNotes,pendingResolved:day.pendingResolved===true}: {})}}if(Array.isArray(raw?.essays))x.essays=raw.essays.filter(e=>e&&validDate(e.date)).map(e=>({...e,id:String(e.id||'e-'+Math.random()),theme:String(e.theme||''),status:e.status==='draft'?'draft':'completed'}));if(Array.isArray(raw?.adjustments))x.adjustments=raw.adjustments.map(a=>({...a,id:String(a.id||('adj-'+Math.random()))})).filter(a=>a&&['questions','hours'].includes(a.kind)&&Number.isFinite(Number(a.amount))&&Number(a.amount)>0&&(a.kind==='hours'||(a.subject==='legacy'||subjects.some(s=>s.id===a.subject))));if(Object.keys(plans).length)x.subjectPlans=plans;if(typeof raw?.essayNotes==='string')x.essayNotes=raw.essayNotes;if(Array.isArray(raw?.essayTimeLog))x.essayTimeLog=[...new Map(raw.essayTimeLog.filter(validEssayTimeEntry).map(e=>[e.id,{id:e.id,date:e.date,minutes:e.minutes}])).values()];return x}
 function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&[2,3,4].includes(x.version)&&x.days)return hydrate(x)}catch(_){}return fresh()}
 const SITE_ROLE = 'andre';
-const PROFILE_NAMES={andre:'ANDRÉ',jessica:'JÉSSICA',taina:'TAINÁ',eloisa:'ELOÍSA'};
+const PROFILE_NAMES={andre:'ANDRÉ',jessica:'JÉSSICA',fabiano:'FABIANO',taina:'TAINÁ',eloisa:'ELOÍSA'};
 let activeProfile=SITE_ROLE, sessionReady=false, admin=false, groupReady=false;
 let CONTENT_ADMIN=false;
 const own=()=>sessionReady&&activeProfile===SITE_ROLE;
-const canView=()=>sessionReady&&(activeProfile!=='andre'||admin);
+const canView=()=>sessionReady&&(admin||activeProfile===SITE_ROLE);
 const groupEdit=()=>sessionReady&&admin&&groupReady&&activeProfile==='jessica';
 
 // Conteúdo compartilhado em memória, separado dos registros privados.
@@ -596,13 +550,14 @@ let selectedEdital=null;
 
 function paintMenu(){document.querySelectorAll('.menu-item').forEach(b=>{const on=b.dataset.profile?b.dataset.profile===activeProfile:b.dataset.month?(['calendar','day'].includes(view)&&b.dataset.month===month):b.dataset.view===view;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))})}
 function show(v){if(v==='essay'||(['history','planning','backup','adjust'].includes(v)&&!own())||(!canView()&&v!=='calendar'))v='calendar';view=v;['calendar','day','history','planning','backup','essay','adjust','edital'].forEach(x=>$(x+'View').classList.toggle('hidden',v!==x));paintMenu();if(v==='calendar')renderMonth();if(v==='history')renderHistory();if(v==='essay')renderEssays();renderTop()}
-function openMonth(m){month=m;show('calendar')}
- function renderMonth(){const y=2027,m=2,last=new Date(y,m,0).getDate(),first=new Date(y,m-1,1).getDay();
+const MONTHS={'2026-12':'DEZEMBRO 2026','2027-01':'JANEIRO 2027','2027-02':'FEVEREIRO 2027'};
+function openMonth(m){if(!MONTHS[m])return;month=m;selected=null;show('calendar')}
+ function renderMonth(){const [y,m]=month.split('-').map(Number),last=new Date(y,m,0).getDate(),first=new Date(y,m-1,1).getDay();
  const cols=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'].map(w=>`<div class="weekday">${w}</div>`);for(let i=0;i<first;i++)cols.push('<div class="day empty"></div>');
- for(let n=1;n<=last;n++){const d=`${y}-${String(m).padStart(2,'0')}-${String(n).padStart(2,'0')}`,t=dayType(d),rec=own()?state.days[d]:null,done=t==='study'?!!rec?.studied&&!!rec?.quizzes?.length:!!rec?.quizzes?.length,partial=t==='study'&&rec?.studied&&!rec?.quizzes?.length,label={study:'ESTUDO',general:'GERAL',final:'SIMULADO',exam:'PROVA',unplanned:''}[t];cols.push(`<button type="button" data-day="${d}" class="day ${t} ${t!=='unplanned'&&done?'done':''} ${partial?'partial':''} ${selected===d&&t==='study'?'selected':''} ${t==='study'&&hasPending(rec)?'pending':''}" ${t==='unplanned'||!canView()?'disabled':''} aria-label="${datePt(d)} ${label||'sem atividade'}${t==='study'&&hasPending(rec)?' — pendência em aberto':''}"><span>${n}</span>${label?`<small>${label}</small>`:''}${t==='study'&&hasPending(rec)?'<small class="pending-indicator">PENDÊNCIA</small>':''}</button>`)}
- $('calendarMonth').innerHTML=`<h3>${PROFILE_NAMES[activeProfile]} — FEVEREIRO 2027</h3><div class="calgrid">${cols.join('')}</div>`;$('studyDayCount').textContent=STUDY.size;$('generalDayCount').textContent=GENERAL.size+FINAL.size;$('pendingMonthCount').textContent=own()?[...STUDY].filter(d=>d.startsWith(month+'-')&&hasPending(state.days[d])).length:0;}
-function nextScheduledDay(d){if(!d)return null;return [...new Set([...STUDY,...GENERAL,...FINAL,'2027-02-28'])].sort().find(date=>date>d)||null;}
-function previousScheduledDay(d){if(!d)return null;return [...new Set([...STUDY,...GENERAL,...FINAL,'2027-02-28'])].sort().reverse().find(date=>date<d)||null;}
+ for(let n=1;n<=last;n++){const d=`${y}-${String(m).padStart(2,'0')}-${String(n).padStart(2,'0')}`,t=dayType(d),rec=own()?state.days[d]:null,done=t==='study'?!!rec?.studied&&!!rec?.quizzes?.length:!!rec?.quizzes?.length,partial=t==='study'&&rec?.studied&&!rec?.quizzes?.length,label={study:'ESTUDO',general:'GERAL',final:'SIMULADO',exam:'PROVA',unplanned:''}[t],blank=EXTRA_DAYS.has(d)&&!rec?.studied&&!rec?.quizzes?.length&&!hasPending(rec)&&!sharedValue('day_'+d,rec?.topic||'').trim();cols.push(`<button type="button" data-day="${d}" class="day ${t} ${blank?'blank-day':''} ${t!=='unplanned'&&done?'done':''} ${partial?'partial':''} ${selected===d&&t==='study'?'selected':''} ${t==='study'&&hasPending(rec)?'pending':''}" ${t==='unplanned'||!canView()?'disabled':''} aria-label="${datePt(d)} ${label||'sem atividade'}${t==='study'&&hasPending(rec)?' — pendência em aberto':''}"><span>${n}</span>${label&&!blank?`<small>${label}</small>`:''}${t==='study'&&hasPending(rec)?'<small class="pending-indicator">PENDÊNCIA</small>':''}</button>`)}
+ $('calendarMonth').innerHTML=`<h3>${MONTHS[month]}</h3><div class="calgrid">${cols.join('')}</div>`;$('studyDayCount').textContent=[...STUDY].filter(d=>d.startsWith(month+'-')).length;$('generalDayCount').textContent=[...GENERAL,...FINAL].filter(d=>d.startsWith(month+'-')).length;$('pendingMonthCount').textContent=own()?Object.keys(state.days).filter(d=>d.startsWith(month+'-')&&hasPending(state.days[d])).length:0;document.querySelector('.calendar-foot').classList.toggle('hidden',month!=='2027-02');}
+function nextScheduledDay(d){if(!d)return null;return [...new Set([...EXTRA_DAYS,...STUDY,...GENERAL,...FINAL,'2027-02-28'])].sort().find(date=>date>d)||null;}
+function previousScheduledDay(d){if(!d)return null;return [...new Set([...EXTRA_DAYS,...STUDY,...GENERAL,...FINAL,'2027-02-28'])].sort().reverse().find(date=>date<d)||null;}
 function updatePreviousDayButton(){const prev=previousScheduledDay(selected),button=$('prevDay');button.disabled=!prev;button.title=prev?'Voltar para '+datePt(prev):'Primeiro dia do calendário';button.setAttribute('aria-label',prev?'Dia anterior: '+datePt(prev):'Não há dia anterior programado');}
 function updateNextDayButton(){const next=nextScheduledDay(selected),button=$('nextDay');button.disabled=!next;button.title=next?'Avançar para '+datePt(next):'Último dia do calendário';button.setAttribute('aria-label',next?'Próximo dia: '+datePt(next):'Não há próximo dia programado');}
 function openDay(d){if(!canView())return;const t=dayType(d);if(t==='unplanned')return;selected=d;month=d.slice(0,7);show('day');updatePreviousDayButton();updateNextDayButton();$('dayTitle').textContent=new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'}).toUpperCase();$('dayTag').className='tag '+(t==='general'||t==='final'?'red':'');$('dayTag').textContent={study:'ESTUDO DIÁRIO',general:'SIMULADO GERAL',final:'RETA FINAL',exam:'PROVA OBJETIVA'}[t];$('dayHint').textContent={study:'5H DE TEORIA + 1H30 DE SIMULADO E CORREÇÃO • TOTAL 6H30',general:'SIMULADO GERAL DO CONTEÚDO ACUMULADO',final:'SOMENTE SIMULADOS E CORREÇÃO',exam:'DIA DA PROVA'}[t];$('planTopic').value=sharedValue('day_'+d,getDay(d).topic||'');$('studyTime').value=getDay(d).studied||validStudyMinutes(getDay(d).studyMinutes)?formatStudyMinutes(studyMinutes(d,getDay(d))):'';$('generalTopic').value=sharedValue('sim_'+d,getDay(d).generalTopic||'');refreshMaterialPreview('planTopic');refreshMaterialPreview('generalTopic');$('generalFeedback').textContent='';$('studyFeedback').textContent='';renderPendingNotes();updateStudyButton();clearQuizForm();renderQuizzes();renderDaySections();}
@@ -702,23 +657,24 @@ initMaterialEditors();
 if(!CONTENT_ADMIN)for(const id of ['savePlan','saveGeneralTopic','saveEditalPlan','saveEssayNotes'])$(id).classList.add('hidden');
 function applySharedTexts(texts){
  const previous=sharedTexts;
- sharedTexts=Object.fromEntries(Object.entries(texts||{}).filter(([k,v])=>typeof v==='string'&&/^(day_2027-02-\d{2}|sim_2027-02-\d{2}|subject_(pt|mrl|leg|inf|esp))$/.test(k)));
+ sharedTexts=Object.fromEntries(Object.entries(texts||{}).filter(([k,v])=>typeof v==='string'&&/^(day_(?:2026-12|2027-0[12])-\d{2}|sim_(?:2026-12|2027-0[12])-\d{2}|subject_(pt|mrl|leg|inf|esp))$/.test(k)));
  if(activeProfile==='andre'||!canView())return;
+ if(view==='calendar'){renderMonth();return;}
  const fields=view==='day'&&selected?[['planTopic','day_'+selected],['generalTopic','sim_'+selected]]:view==='edital'&&selectedEdital?[['editalPlan','subject_'+selectedEdital]]:[];
  for(const [id,key] of fields){if(groupEdit()&&!$(id).classList.contains('hidden')&&$(id).value!==(previous[key]??''))continue;$(id).value=sharedTexts[key]??'';refreshMaterialPreview(id);}
 }
 function refreshAccess(){
  CONTENT_ADMIN=sessionReady&&admin&&(activeProfile==='andre'||groupEdit());
  for(const id of ['savePlan','saveGeneralTopic','saveEditalPlan','saveEssayNotes'])$(id).classList.toggle('hidden',!CONTENT_ADMIN);
- document.querySelectorAll('.profile-tab').forEach(b=>{b.disabled=b.dataset.profile==='andre'&&SITE_ROLE!=='andre';});
- $('accessNote').textContent=!sessionReady?'Entre com sua conta Google para acessar o planejamento e os registros.':activeProfile==='andre'?'ANDRÉ — planejamento exclusivo e registros pessoais':PROFILE_NAMES[activeProfile]+' — '+(groupEdit()?'EDIÇÃO DO PLANO DO GRUPO • reflete em Tainá e Eloísa':own()?'PLANO DO GRUPO • seus registros individuais':'PLANO DO GRUPO • somente consulta, sem registros pessoais');
+ document.querySelectorAll('.profile-tab').forEach(b=>{const allowed=admin||b.dataset.profile===SITE_ROLE;b.classList.toggle('hidden',!allowed);b.disabled=!sessionReady||!allowed;});
+ document.body.dataset.activeProfile=activeProfile;
  renderTop();
 }
-function switchProfile(p){if(!PROFILE_NAMES[p]||(p==='andre'&&SITE_ROLE!=='andre'))return;activeProfile=p;selected=null;refreshAccess();show('calendar');}
+function switchProfile(p){if(!sessionReady||!PROFILE_NAMES[p]||(!admin&&p!==SITE_ROLE))return;activeProfile=p;selected=null;refreshAccess();show('calendar');}
 function sendGroupText(key,value,feedback,id){
  if(!groupEdit())return;
  const btn=$({planTopic:'savePlan',generalTopic:'saveGeneralTopic',editalPlan:'saveEditalPlan'}[id]);btn.disabled=true;$(feedback).textContent='SALVANDO NO FIREBASE...';
- window.GCMSapucaiaWriteGroup(key,value).then(()=>{sharedTexts[key]=value;if(activeProfile==='jessica'){if($(id).value===value)refreshMaterialPreview(id);$(feedback).textContent='CONTEÚDO SINCRONIZADO COM TAINÁ E ELOÍSA';}}).catch(err=>{$(feedback).textContent='NÃO SALVO: '+(err.code||err.message);}).finally(()=>btn.disabled=false);
+ window.GCMSapucaiaWriteGroup(key,value).then(()=>{sharedTexts[key]=value;if(activeProfile==='jessica'){if($(id).value===value)refreshMaterialPreview(id);$(feedback).textContent='CONTEÚDO DO GRUPO SINCRONIZADO';}}).catch(err=>{$(feedback).textContent='NÃO SALVO: '+(err.code||err.message);}).finally(()=>btn.disabled=false);
 }
 document.querySelectorAll('[data-profile]').forEach(b=>b.addEventListener('click',()=>switchProfile(b.dataset.profile)));
 // MENU E CALENDÁRIO
@@ -948,7 +904,7 @@ function startShared(){
 }
 window.GCMSapucaiaWriteGroup=async(key,value)=>{
  if(!initialized||!sharedReady||!sharedRef||SITE_ROLE!=='andre'||currentUser?.uid!==ADMIN_UID)throw Error('Somente o André pode editar o plano do grupo');
- if(!/^(day_2027-02-\d{2}|sim_2027-02-\d{2}|subject_(pt|mrl|leg|inf|esp))$/.test(key)||typeof value!=='string')throw Error('Campo inválido');
+ if(!/^(day_(?:2026-12|2027-0[12])-\d{2}|sim_(?:2026-12|2027-0[12])-\d{2}|subject_(pt|mrl|leg|inf|esp))$/.test(key)||typeof value!=='string')throw Error('Campo inválido');
  await setDoc(sharedRef,{texts:{[key]:value},updatedAt:serverTimestamp()},{merge:true});
 };
 sharedRetry.addEventListener('click',startShared);
@@ -1098,6 +1054,6 @@ try {
 }
 </script>
 
-<footer class="site-footer"><div class="site-footer-line"></div><div class="site-footer-text">O que fizemos na vida ecoa na eternidade!</div></footer>
+
 </body>
 </html>
